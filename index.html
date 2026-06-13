@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Content Plan — المستوى المبتدئ</title>
+    <meta name="description" content="خطة محتوى شاملة لتعليم الذكاء الاصطناعي من الصفر — المستوى المبتدئ">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">AI Content Plan</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#philosophy">الفلسفة</a></li>
+                <li><a href="#sections">الأقسام</a></li>
+                <li><a href="#episodes">الحلقات</a></li>
+                <li><a href="#reels">Reels</a></li>
+                <li><a href="#projects">المشاريع</a></li>
+                <li><a href="#timeline">الجدول</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#philosophy">الفلسفة</a></li>
+            <li><a href="#sections">الأقسام</a></li>
+            <li><a href="#episodes">الحلقات</a></li>
+            <li><a href="#reels">Reels</a></li>
+            <li><a href="#projects">المشاريع</a></li>
+            <li><a href="#timeline">الجدول</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🟢 المستوى الأول</div>
+            <h1 class="hero-title">
+                <span class="title-line">رحلة تعلم</span>
+                <span class="title-line gradient-text">الذكاء الاصطناعي</span>
+                <span class="title-line">من الصفر المطلق</span>
+            </h1>
+            <p class="hero-subtitle">
+                26 حلقة مفصلة · 3 مشاريع عملية · 3 أشهر
+                <br>
+                <strong>"لو الطالب مفهمش، المشكلة في الشرح مش في الطالب"</strong>
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">26</span>
+                    <span class="stat-label">حلقة</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">أقسام</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">مشاريع</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">12+</span>
+                    <span class="stat-label">فكرة Reel</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#episodes" class="btn btn-primary">شوف الحلقات</a>
+                <a href="#philosophy" class="btn btn-outline">الفلسفة التعليمية</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="level-path">
+                <div class="path-node active">
+                    <span class="node-icon">🟢</span>
+                    <span class="node-label">مبتدئ</span>
+                </div>
+                <div class="path-line"></div>
+                <a href="intermediate.html" class="path-node">
+                    <span class="node-icon">🟡</span>
+                    <span class="node-label">متوسط</span>
+                </a>
+                <div class="path-line"></div>
+                <a href="advanced.html" class="path-node">
+                    <span class="node-icon">🔴</span>
+                    <span class="node-label">محترف</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Philosophy Section -->
+    <section class="section philosophy" id="philosophy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">💡 الأساس</span>
+                <h2 class="section-title">الفلسفة التعليمية</h2>
+                <p class="section-desc">كل موضوع يتشرح بـ 4 طبقات — مفيش طالب هيفوتهم الأربعة</p>
+            </div>
+            <div class="philosophy-grid">
+                <div class="philosophy-card" data-layer="1">
+                    <div class="card-number">01</div>
+                    <div class="card-icon">🌍</div>
+                    <h3>التشبيه</h3>
+                    <p>"الموضوع ده زي..."</p>
+                    <div class="card-detail">ربط المفهوم بحاجة الطالب يعرفها من حياته اليومية. الطالب بيفهم الجديد لما يربطه بالمألوف.</div>
+                    <div class="card-example">
+                        <strong>مثال:</strong> "Gradient Descent زي واحد واقف على جبل في الضلمة وعايز ينزل لأقل نقطة"
+                    </div>
+                </div>
+                <div class="philosophy-card" data-layer="2">
+                    <div class="card-number">02</div>
+                    <div class="card-icon">🎯</div>
+                    <h3>المثال العملي</h3>
+                    <p>"تخيل إنك..."</p>
+                    <div class="card-detail">مثال محسوس بأرقام وسيناريوهات حقيقية. الطالب بيشوف المفهوم شغال على حاجة يقدر يلمسها.</div>
+                    <div class="card-example">
+                        <strong>مثال:</strong> "لو عندك 3 شقق وعايز تتوقع سعر الرابعة بناءً على المساحة"
+                    </div>
+                </div>
+                <div class="philosophy-card" data-layer="3">
+                    <div class="card-number">03</div>
+                    <div class="card-icon">💻</div>
+                    <h3>الكود</h3>
+                    <p>"تعال نشوف ده بالكود..."</p>
+                    <div class="card-detail">كود Python قصير وواضح. الطالب بيشوف المفهوم بيتنفذ قدامه ويقدر يعدل عليه.</div>
+                    <div class="card-example">
+                        <strong>مثال:</strong> بناء Linear Regression من الصفر بـ 15 سطر NumPy
+                    </div>
+                </div>
+                <div class="philosophy-card" data-layer="4">
+                    <div class="card-number">04</div>
+                    <div class="card-icon">🛠️</div>
+                    <h3>المشروع</h3>
+                    <p>"تعال نبني حاجة بجد..."</p>
+                    <div class="card-detail">مشروع كامل الطالب يبنيه بإيده. التعلم الحقيقي بيحصل لما تبني، مش لما تتفرج.</div>
+                    <div class="card-example">
+                        <strong>مثال:</strong> بناء "متنبئ أسعار الشقق" من تنظيف البيانات للنتيجة
+                    </div>
+                </div>
+            </div>
+
+            <div class="episode-structure">
+                <h3 class="structure-title">📋 هيكل كل حلقة</h3>
+                <div class="structure-flow">
+                    <div class="flow-step">
+                        <span class="flow-icon">🪝</span>
+                        <span class="flow-label">Hook</span>
+                        <span class="flow-time">30 ثانية</span>
+                        <span class="flow-desc">سؤال أو مشكلة تشد الانتباه</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <span class="flow-icon">🌍</span>
+                        <span class="flow-label">ليه مهم؟</span>
+                        <span class="flow-time">2 دقيقة</span>
+                        <span class="flow-desc">ربط بالحياة أو بالـ AI</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <span class="flow-icon">🎯</span>
+                        <span class="flow-label">التشبيه</span>
+                        <span class="flow-time">3 دقايق</span>
+                        <span class="flow-desc">شرح كأنك بتكلم طفل</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <span class="flow-icon">📐</span>
+                        <span class="flow-label">الشرح التقني</span>
+                        <span class="flow-time">10-15 دقيقة</span>
+                        <span class="flow-desc">المفهوم الحقيقي بالرسم</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <span class="flow-icon">💻</span>
+                        <span class="flow-label">الكود</span>
+                        <span class="flow-time">5-10 دقايق</span>
+                        <span class="flow-desc">تطبيق عملي على الشاشة</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <span class="flow-icon">📝</span>
+                        <span class="flow-label">ملخص + تمرين</span>
+                        <span class="flow-time">2 دقيقة</span>
+                        <span class="flow-desc">واجب عملي</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sections Overview -->
+    <section class="section sections-overview" id="sections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📚 نظرة عامة</span>
+                <h2 class="section-title">أقسام المستوى المبتدئ</h2>
+                <p class="section-desc">3 أقسام متدرجة — كل قسم يبني على اللي قبله</p>
+            </div>
+            <div class="sections-grid">
+                <div class="section-card" data-section="A">
+                    <div class="section-card-header">
+                        <span class="section-letter">A</span>
+                        <span class="section-badge python-badge">Python</span>
+                    </div>
+                    <h3>أساسيات Python</h3>
+                    <p>الأدوات الأساسية اللي محتاجها — مش Python كلها، بس اللي AI محتاجه</p>
+                    <div class="section-meta">
+                        <span>📺 6 حلقات</span>
+                        <span>⏱️ أسبوعين</span>
+                        <span>📋 لا يوجد متطلبات</span>
+                    </div>
+                    <ul class="section-topics">
+                        <li>Variables, Loops, Conditions</li>
+                        <li>Lists, Dictionaries</li>
+                        <li>Functions</li>
+                        <li>NumPy الأساسي</li>
+                    </ul>
+                </div>
+                <div class="section-card" data-section="B">
+                    <div class="section-card-header">
+                        <span class="section-letter">B</span>
+                        <span class="section-badge math-badge">Math + Prob</span>
+                    </div>
+                    <h3>الرياضيات والاحتمالات</h3>
+                    <p>الأساس الرياضي — مش معادلات معقدة، أفكار وفهم</p>
+                    <div class="section-meta">
+                        <span>📺 10 حلقات</span>
+                        <span>⏱️ شهر</span>
+                        <span>📋 يتطلب القسم A</span>
+                    </div>
+                    <ul class="section-topics">
+                        <li>Vectors & Matrices</li>
+                        <li>المشتقات & Gradient Descent</li>
+                        <li>الاحتمالات & Bayes</li>
+                        <li>التوزيعات & Loss Functions</li>
+                    </ul>
+                </div>
+                <div class="section-card" data-section="C">
+                    <div class="section-card-header">
+                        <span class="section-letter">C</span>
+                        <span class="section-badge ml-badge">First ML</span>
+                    </div>
+                    <h3>أول Machine Learning</h3>
+                    <p>بناء أول موديلات وفهم كل سطر فيها</p>
+                    <div class="section-meta">
+                        <span>📺 10 حلقات</span>
+                        <span>⏱️ شهر</span>
+                        <span>📋 يتطلب القسم A + B</span>
+                    </div>
+                    <ul class="section-topics">
+                        <li>ML Concepts & Pandas</li>
+                        <li>Linear & Logistic Regression</li>
+                        <li>Decision Trees & Random Forest</li>
+                        <li>Evaluation & Feature Engineering</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section class="section episodes" id="episodes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🎬 الحلقات بالتفصيل</span>
+                <h2 class="section-title">كل حلقة بكل التفاصيل</h2>
+                <p class="section-desc">عنوان + تشبيه + محتوى تقني + كود + تمرين</p>
+            </div>
+
+            <!-- Section Filter -->
+            <div class="episode-filters">
+                <button class="filter-btn active" data-filter="all">الكل (26)</button>
+                <button class="filter-btn" data-filter="A">
+                    <span class="filter-dot python-dot"></span> القسم A — Python (6)
+                </button>
+                <button class="filter-btn" data-filter="B">
+                    <span class="filter-dot math-dot"></span> القسم B — Math (10)
+                </button>
+                <button class="filter-btn" data-filter="C">
+                    <span class="filter-dot ml-dot"></span> القسم C — ML (10)
+                </button>
+            </div>
+
+            <!-- Episodes List -->
+            <div class="episodes-list" id="episodesList">
+
+                <!-- ============ SECTION A: PYTHON ============ -->
+                <div class="section-divider" data-section="A">
+                    <div class="divider-content">
+                        <span class="divider-icon">🐍</span>
+                        <h3>القسم A: أساسيات Python</h3>
+                        <p>6 حلقات · أسبوعين · بدون متطلبات</p>
+                    </div>
+                </div>
+
+                <!-- EP01 -->
+                <article class="episode-card" data-section="A" data-ep="1">
+                    <div class="ep-header">
+                        <div class="ep-number">01</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag python-tag">Python</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~20 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">إيه هو البرمجة أصلاً؟ — أول سطر كود في حياتك</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>البرمجة زي إنك بتكتب <strong>وصفة طبخ</strong>. بتقول للكمبيوتر "اعمل 1، بعدين 2، بعدين 3" وهو بينفذ بالترتيب. الكمبيوتر مش ذكي — هو مجرد عبد مطيع بينفذ اللي بتقوله بالظبط.</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>إيه هو الكمبيوتر — ببساطة: آلة حاسبة سريعة جداً</li>
+                            <li>إيه هو البرنامج — مجموعة تعليمات</li>
+                            <li>ليه Python — لأنها أقرب لغة للإنجليزي</li>
+                            <li>تنصيب Python أو فتح Google Colab (بدون تنصيب)</li>
+                            <li><code>print("Hello World")</code> — أول سطر كود</li>
+                            <li>Variables — زي الأدراج اللي بتحط فيها حاجات</li>
+                            <li>أنواع البيانات: Numbers, Strings, Booleans</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>اسم = "أحمد"
+عمر = 25
+print(f"أنا {اسم} وعندي {عمر} سنة")
+
+# حسابات بسيطة
+سعر = 100
+خصم = 0.2
+السعر_النهائي = سعر * (1 - خصم)
+print(f"السعر بعد الخصم: {السعر_النهائي}")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>اكتب برنامج يسألك اسمك وعمرك ويقولك "أهلاً يا [اسم]، هتتعلم AI وعندك [عمر] سنة!"</p>
+                    </div>
+                </article>
+
+                <!-- EP02 -->
+                <article class="episode-card" data-section="A" data-ep="2">
+                    <div class="ep-header">
+                        <div class="ep-number">02</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag python-tag">Python</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~20 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">لو... يبقى — إزاي الكمبيوتر بياخد قرارات</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>تخيل إنك واقف في <strong>مفترق طرق</strong>. لو المطر نزل → هتاخد الشمسية. لو لأ → هتمشي عادي. ده بالظبط <code>if/else</code>.</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li><code>if</code>, <code>elif</code>, <code>else</code> — الشروط</li>
+                            <li>Comparison operators: <code>==</code>, <code>!=</code>, <code>&gt;</code>, <code>&lt;</code></li>
+                            <li>Logical operators: <code>and</code>, <code>or</code>, <code>not</code></li>
+                            <li>ربط بالـ AI: الموديل بياخد قرار — "لو الاحتمال > 50% يبقى spam"</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>درجة = 85
+
+if درجة >= 90:
+    print("ممتاز! 🌟")
+elif درجة >= 75:
+    print("جيد جداً 👍")
+elif درجة >= 60:
+    print("جيد")
+else:
+    print("محتاج تذاكر أكتر 📚")
+
+# ربط بالـ AI:
+احتمال_spam = 0.85
+if احتمال_spam > 0.5:
+    print("🚫 الرسالة دي Spam!")
+else:
+    print("✅ الرسالة دي مش Spam")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>اعمل برنامج "تشخيص بسيط" — بيسألك عن أعراض (صداع؟ حرارة؟ كحة؟) وبيقولك ممكن يكون إيه</p>
+                    </div>
+                </article>
+
+                <!-- EP03 -->
+                <article class="episode-card" data-section="A" data-ep="3">
+                    <div class="ep-header">
+                        <div class="ep-number">03</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag python-tag">Python</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~20 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">الحلقات — خلي الكمبيوتر يكرر بدالك</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>تخيل إنك عايز تبعت رسالة لـ <strong>1000 واحد</strong>. هتكتبها 1000 مرة؟ لا — هتقول للكمبيوتر "كرر الرسالة دي 1000 مرة". وده اللي بيحصل في تدريب AI — الموديل بيشوف البيانات مرة ورا مرة (epochs).</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li><code>for</code> loop — التكرار المحدد</li>
+                            <li><code>while</code> loop — التكرار بشرط</li>
+                            <li><code>break</code> و <code>continue</code></li>
+                            <li><code>range()</code> — إنشاء تسلسل أرقام</li>
+                            <li>ربط بالـ AI: Training Loop — الموديل بيتدرب بالتكرار</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>for i in range(5):
+    print(f"دي المرة رقم {i+1}")
+
+# ده اللي بيحصل لما بندرب موديل (مبسط)
+خطأ = 100
+for epoch in range(10):
+    خطأ = خطأ * 0.7   # الخطأ بيقل كل مرة
+    print(f"المرة {epoch+1}: الخطأ = {خطأ:.1f}")
+# الموديل بيتحسن مع كل تكرار!</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>اعمل لعبة "خمن الرقم" — الكمبيوتر يختار رقم عشوائي وانت تخمن لغاية ما تجيبه</p>
+                    </div>
+                </article>
+
+                <!-- EP04 -->
+                <article class="episode-card" data-section="A" data-ep="4">
+                    <div class="ep-header">
+                        <div class="ep-number">04</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag python-tag">Python</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Lists و Dictionaries — إزاي تنظم البيانات</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p><strong>List</strong> = زي طابور ناس — كل واحد له ترتيب. <strong>Dictionary</strong> = زي دفتر تليفونات — كل اسم مربوط برقم. كل dataset في AI = list of dictionaries!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>Lists: إنشاء، إضافة، حذف، slicing</li>
+                            <li>Dictionaries: key-value pairs</li>
+                            <li>List Comprehension (مقدمة بسيطة)</li>
+                            <li>ربط بالـ AI: "كل dataset = list of dictionaries"</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>درجات = [90, 85, 78, 92, 88]
+print(f"أعلى درجة: {max(درجات)}")
+print(f"المتوسط: {sum(درجات)/len(درجات)}")
+
+طالب = {
+    "الاسم": "أحمد",
+    "العمر": 20,
+    "الدرجات": [90, 85, 78]
+}
+print(f"{طالب['الاسم']} متوسطه {sum(طالب['الدرجات'])/3:.1f}")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>اعمل برنامج "سجل الطلاب" — يضيف طلاب، يحسب المتوسط، يجيب أعلى وأقل درجة</p>
+                    </div>
+                </article>
+
+                <!-- EP05 -->
+                <article class="episode-card" data-section="A" data-ep="5">
+                    <div class="ep-header">
+                        <div class="ep-number">05</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag python-tag">Python</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~20 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Functions — متكررش نفسك</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>الـ Function زي <strong>الوصفة</strong>. بتكتبها مرة واحدة وبتستخدمها كل ما تحتاجها. وفي AI: <strong>كل موديل هو في الأساس function كبيرة</strong> — بتاخد input وبتطلع output.</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>تعريف function: <code>def</code></li>
+                            <li>Parameters و Return values</li>
+                            <li>Default parameters</li>
+                            <li>ربط بالـ AI: "كل موديل = function(input) → output"</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>def احسب_المتوسط(درجات):
+    return sum(درجات) / len(درجات)
+
+print(احسب_المتوسط([90, 85, 78]))  # 84.33
+
+# موديل AI مبسط جداً:
+def predict_spam(message):
+    spam_words = ["مبروك", "كسبت", "مجاناً", "فوز"]
+    for word in spam_words:
+        if word in message:
+            return "🚫 SPAM"
+    return "✅ مش Spam"
+
+print(predict_spam("مبروك كسبت مليون!"))
+print(predict_spam("هنتقابل الساعة 5"))</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>اعمل مكتبة functions (حساب مساحات، تحويل حرارة، spam detector)</p>
+                    </div>
+                </article>
+
+                <!-- EP06 -->
+                <article class="episode-card" data-section="A" data-ep="6">
+                    <div class="ep-header">
+                        <div class="ep-number">06</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag python-tag">Python</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">NumPy — الأساس اللي AI كله مبني عليه</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>لو Python العادي زي <strong>الآلة الحاسبة اليدوية</strong>، NumPy زي <strong>الآلة الحاسبة العلمية</strong> — بتعمل نفس الحاجة بس أسرع ألف مرة مع أرقام كتير. كل AI في الدنيا مبني على NumPy.</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>ليه NumPy مش Python العادي (vectorization vs loops)</li>
+                            <li>إنشاء arrays: <code>np.array</code>, <code>np.zeros</code>, <code>np.ones</code>, <code>np.random</code></li>
+                            <li>عمليات أساسية: الجمع، الطرح، الضرب</li>
+                            <li>Indexing و Slicing</li>
+                            <li><code>shape</code>, <code>reshape</code></li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+# Python عادي — بطيء
+numbers = [1, 2, 3, 4, 5]
+doubled = [n * 2 for n in numbers]
+
+# NumPy — سريع وبسيط
+arr = np.array([1, 2, 3, 4, 5])
+doubled = arr * 2  # سطر واحد!
+
+# مصفوفة درجات
+grades = np.array([90, 85, 78, 92, 88, 76, 95])
+print(f"المتوسط: {grades.mean():.1f}")
+print(f"أعلى درجة: {grades.max()}")
+print(f"الناجحين: {(grades >= 60).sum()}")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 مشروع القسم A:</h4>
+                        <p>اعمل "محلل درجات الطلاب" — بياخد درجات فصل كامل ويحسب المتوسط، أعلى/أقل درجة، عدد الناجحين والراسبين + رسم بياني</p>
+                    </div>
+                </article>
+
+                <!-- ============ SECTION B: MATH ============ -->
+                <div class="section-divider" data-section="B">
+                    <div class="divider-content">
+                        <span class="divider-icon">📐</span>
+                        <h3>القسم B: الرياضيات والاحتمالات</h3>
+                        <p>10 حلقات · شهر · الأفكار مش المعادلات</p>
+                    </div>
+                </div>
+
+                <!-- EP07 -->
+                <article class="episode-card" data-section="B" data-ep="7">
+                    <div class="ep-header">
+                        <div class="ep-number">07</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag math-tag">Math</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~15 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">الأرقام بتوصف العالم — مقدمة للرياضيات في AI</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>تخيل إنك عايز توصف لصاحبك مكان القهوة: "امشي <strong>3 شوارع لقدام و2 شمال</strong>". ده vector! أنت بتستخدم رياضيات AI في حياتك <strong>كل يوم</strong> من غير ما تعرف.</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>ليه AI محتاج رياضيات (الكمبيوتر مبيفهمش كلام — بيفهم أرقام بس)</li>
+                            <li>الألوان = 3 أرقام (R, G, B) → <code>(255, 0, 0)</code> = أحمر</li>
+                            <li>الموقع = رقمين (x, y)</li>
+                            <li>الصورة = جدول أرقام كبير</li>
+                            <li>رسالة مطمئنة: "الرياضيات اللي محتاجها أبسط مما تتخيل"</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+# كل لون = 3 أرقام
+أحمر = [255, 0, 0]
+أخضر = [0, 255, 0]
+أزرق = [0, 0, 255]
+
+# كل موقع = رقمين
+القهوة = [30.0444, 31.2357]  # خط العرض والطول
+
+# كل صورة = مصفوفة أرقام كبيرة
+صورة = np.random.randint(0, 255, (100, 100, 3))
+print(f"الصورة حجمها: {صورة.shape}")
+# (100, 100, 3) = 100 بكسل × 100 بكسل × 3 ألوان</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>حوّل 5 حاجات من حياتك اليومية لأرقام (شخص، أغنية، فيلم، مكان، أكلة)</p>
+                    </div>
+                </article>
+
+                <!-- EP08 -->
+                <article class="episode-card" data-section="B" data-ep="8">
+                    <div class="ep-header">
+                        <div class="ep-number">08</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag math-tag">Math</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Vectors — السهم اللي بيوصف أي حاجة بأرقام</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>الـ Vector زي <strong>العنوان على GPS</strong>. لما تقول "الشقة في الدور 3، شقة 5" → ده vector [3, 5]. لما تضيف الإيجار: [3, 5, 2000]. ممكن تضيف أرقام لغاية ما توصف أي حاجة في الدنيا!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>Vector = قائمة أرقام بتوصف حاجة</li>
+                            <li>عمليات: الجمع، الضرب في رقم، Dot Product</li>
+                            <li>Dot Product = قياس التشابه</li>
+                            <li>التطبيق: Word Embeddings — كل كلمة = vector</li>
+                            <li>"ملك" - "راجل" + "ست" ≈ "ملكة" ← ده بيحصل فعلاً!</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+# وصف شقق بـ vectors
+شقة1 = np.array([120, 3, 5, 500000])  # مساحة، غرف، دور، سعر
+شقة2 = np.array([90, 2, 2, 350000])
+شقة3 = np.array([130, 3, 4, 520000])
+
+# قياس التشابه (Dot Product)
+تشابه_1_3 = np.dot(شقة1, شقة3)
+تشابه_1_2 = np.dot(شقة1, شقة2)
+print("شقة 1 أقرب لشقة 3" if تشابه_1_3 > تشابه_1_2 else "شقة 1 أقرب لشقة 2")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>مثّل 5 أفلام كـ vectors (أكشن، كوميدي، رومانسي) واحسب أي فيلمين أقرب لبعض</p>
+                    </div>
+                </article>
+
+                <!-- EP09 -->
+                <article class="episode-card" data-section="B" data-ep="9">
+                    <div class="ep-header">
+                        <div class="ep-number">09</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag math-tag">Math</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Matrices — الجدول السحري</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>الـ Matrix زي <strong>جدول Excel</strong>. كل row = شخص أو حاجة، كل column = صفة. وكل صورة على موبايلك = Matrix كبيرة من الأرقام!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>Matrix = جدول أرقام (مجموعة vectors)</li>
+                            <li>الصورة = Matrix من الـ pixels</li>
+                            <li>عمليات: Transpose, Element-wise</li>
+                            <li>Shape: (rows, columns)</li>
+                            <li>التطبيق: "كل الداتا = Matrix. كل أوزان Neural Network = Matrix"</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+# 3 شقق × 4 صفات = Matrix
+شقق = np.array([
+    [120, 3, 5, 500000],   # شقة 1
+    [90,  2, 2, 350000],   # شقة 2
+    [150, 4, 8, 800000],   # شقة 3
+])
+print(f"Shape: {شقق.shape}")  # (3, 4)
+
+# الصور = Matrices!
+from PIL import Image
+# صورة = np.array(Image.open("photo.jpg"))
+# print(صورة.shape)  # (480, 640, 3) = ارتفاع × عرض × ألوان</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>حمّل أي صورة من الإنترنت وحولها لأرقام واعرضها كـ matrix</p>
+                    </div>
+                </article>
+
+                <!-- EP10 -->
+                <article class="episode-card" data-section="B" data-ep="10">
+                    <div class="ep-header">
+                        <div class="ep-number">10</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag math-tag">Math</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~30 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">ضرب الـ Matrices — العملية اللي بتحرك كل AI</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>تخيل عندك <strong>مصنع</strong>. الخامات (المدخلات) بتدخل من ناحية وبتعدي على <strong>ماكينات</strong> (الأوزان) وبتطلع منتجات (المخرجات). ده بالظبط Neural Network!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>القاعدة: (m×<strong>n</strong>) × (<strong>n</strong>×p) = (m×p)</li>
+                            <li>كل layer في Neural Network = <code>output = W @ input + b</code></li>
+                            <li>ليه matrix multiplication مش loop: أسرع مليون مرة</li>
+                            <li>Forward Pass = ضرب matrices متتالي</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+# Neuron واحد
+مدخلات = np.array([[1, 2, 3]])           # 1×3
+أوزان = np.array([[0.5], [0.3], [0.2]])  # 3×1
+مخرج = مدخلات @ أوزان                     # 1×1
+print(f"مخرج الـ Neuron: {مخرج[0][0]}")   # 1.7
+
+# Neural Network Layer كاملة
+X = np.array([[1, 2, 3]])       # input: 1×3
+W = np.random.randn(3, 4)       # weights: 3×4
+b = np.zeros((1, 4))            # bias: 1×4
+output = X @ W + b              # output: 1×4
+print(f"Output shape: {output.shape}")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>ابني Forward Pass لـ Neural Network بـ 3 طبقات يدوياً بـ NumPy</p>
+                    </div>
+                </article>
+
+                <!-- EP11 -->
+                <article class="episode-card" data-section="B" data-ep="11">
+                    <div class="ep-header">
+                        <div class="ep-number">11</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag math-tag">Math</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">المشتقات — الميزان اللي بيقيس التحسن</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>تخيل إنك بتمشي على <strong>تل وعينك مغمضة</strong>. إزاي تعرف بتنزل ولا بتطلع؟ <strong>بتحس الأرض تحت رجلك</strong>. لو مايلة لتحت → بتنزل. المشتقة = <strong>الميل تحت رجلك</strong>.</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>المشتقة = معدل التغير = "الأرض بتميل قد إيه"</li>
+                            <li>لو f(x) = x² → المشتقة = 2x</li>
+                            <li>عند x=3: الميل = 6 (طالع) | عند x=0: الميل = 0 (أقل نقطة!)</li>
+                            <li>مش محتاج تحفظ قواعد — PyTorch بيحسبها لوحده!</li>
+                            <li>Gradient = vector of derivatives → بيقول للموديل "روح فين"</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import torch
+
+# PyTorch بيحسب المشتقة لوحده!
+x = torch.tensor(3.0, requires_grad=True)
+y = x ** 2        # y = x²
+y.backward()       # احسب المشتقة
+print(x.grad)      # 6.0 → المشتقة!
+
+# تجربة عند نقط مختلفة
+for val in [−3, −1, 0, 1, 3]:
+    x = torch.tensor(float(val), requires_grad=True)
+    y = x ** 2
+    y.backward()
+    print(f"x={val}, الميل={x.grad.item()}")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>ارسم f(x) = x² واحسب المشتقة عند 5 نقط مختلفة. لاحظ: عند أقل نقطة المشتقة = 0!</p>
+                    </div>
+                </article>
+
+                <!-- EP12 -->
+                <article class="episode-card" data-section="B" data-ep="12">
+                    <div class="ep-header">
+                        <div class="ep-number">12</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag math-tag">Math</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~30 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Gradient Descent — إزاي الموديل بيتعلم</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>واقف على <strong>جبل في ضلمة كاملة</strong> ومحتاج تنزل للوادي. مش شايف حاجة! فبتعمل 3 حاجات: <strong>1)</strong> حس الأرض (الـ gradient) <strong>2)</strong> امشي خطوة في اتجاه النزول <strong>3)</strong> كرر. ده <strong>Gradient Descent</strong>!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>المعادلة: <code>w = w - α × dL/dw</code></li>
+                            <li>Learning Rate (α): كبيرة = بتقفز 🏃‍♂️ | صغيرة = بطيء 🐌 | مظبوطة = مثالي 🚶‍♂️</li>
+                            <li>Batch vs Stochastic vs Mini-batch</li>
+                            <li>Animation للنزول على curve مع learning rates مختلفة</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+w = 10.0           # نقطة البداية
+learning_rate = 0.1
+
+for step in range(20):
+    gradient = 2 * w    # المشتقة لـ w²
+    w = w - learning_rate * gradient
+    print(f"خطوة {step+1}: w = {w:.4f}")
+# هيوصل لـ 0 (أقل نقطة في w²) ✅</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>درّب Linear Regression يدوياً بـ Gradient Descent. ارسم الـ Loss وشوفها بتنزل مع كل خطوة</p>
+                    </div>
+                </article>
+
+                <!-- EP13 -->
+                <article class="episode-card" data-section="B" data-ep="13">
+                    <div class="ep-header">
+                        <div class="ep-number">13</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag prob-tag">Probability</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">الاحتمالات — ليه AI مش متأكد أبداً</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>لما تسأل دكتور "عندي صداع، عندي إيه؟" مش بيقولك إجابة واحدة. بيقولك "<strong>ممكن</strong> ضغط (60%)، <strong>ممكن</strong> إرهاق (30%)". <strong>AI بيفكر بنفس الطريقة بالظبط!</strong></p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>الاحتمال = رقم من 0 (مستحيل) لـ 1 (مؤكد)</li>
+                            <li>تجارب عملية: رمي عملة، نرد</li>
+                            <li>Softmax: إزاي الموديل بيقول "85% قطة، 10% كلب، 5% أرنب"</li>
+                            <li>ليه AI بيغلط أحياناً — لأنه شغال بالاحتمالات مش باليقين</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import random
+
+# رمي عملة 1000 مرة
+نتايج = [random.choice(["صورة", "كتابة"]) for _ in range(1000)]
+print(f"صورة: {نتايج.count('صورة')}")   # ~500
+print(f"كتابة: {نتايج.count('كتابة')}") # ~500
+
+# الموديل بيتكلم بالاحتمالات:
+prediction = {"قطة": 0.85, "كلب": 0.10, "أرنب": 0.05}
+best = max(prediction, key=prediction.get)
+print(f"الموديل يقول: {best} ({prediction[best]:.0%})")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>ارمي نرد 10,000 مرة. هل كل رقم بيطلع بنفس النسبة تقريباً؟ ارسم graph!</p>
+                    </div>
+                </article>
+
+                <!-- EP14 -->
+                <article class="episode-card" data-section="B" data-ep="14">
+                    <div class="ep-header">
+                        <div class="ep-number">14</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag prob-tag">Probability</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~30 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Bayes — المعادلة اللي بتخلي AI يتعلم من التجربة</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>شاكك إن صاحبك أكل الساندوتش بتاعك. <strong>قبل أي دليل</strong>: 30%. <strong>لقيت فتات على هدومه</strong>: 70%. <strong>لقيت المايونيز على إيده</strong>: 95%. <strong>كل دليل جديد بيحدّث الاحتمال!</strong></p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li><code>P(A|B) = P(B|A) × P(A) / P(B)</code></li>
+                            <li>Prior → Evidence → Posterior</li>
+                            <li>مثال: Spam Filter بـ Bayes</li>
+                            <li>Naive Bayes Classifier</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>P_spam = 0.3              # 30% من الرسايل spam
+P_word_given_spam = 0.8   # 80% من spam فيها "مبروك كسبت"
+P_word = 0.35             # 35% من كل الرسايل فيها الكلمة
+
+P_spam_given_word = (P_word_given_spam * P_spam) / P_word
+print(f"احتمال Spam: {P_spam_given_word:.1%}")  # 68.6%</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>ابني Spam Filter من الصفر بـ Bayes — يتدرب على رسائل ويتنبأ بالجديدة</p>
+                    </div>
+                </article>
+
+                <!-- EP15 -->
+                <article class="episode-card" data-section="B" data-ep="15">
+                    <div class="ep-header">
+                        <div class="ep-number">15</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag prob-tag">Probability</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~20 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">التوزيعات — أشكال البيانات</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>لو قست طول كل طلاب المدرسة: أغلبهم <strong>في النص</strong>، قليل <strong>طوال أوي</strong> أو <strong>قصيرين أوي</strong>. لو رسمت ده → <strong>شكل الجرس</strong> 🔔 — Normal Distribution — وبتلاقيه في كل حتة!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>Normal Distribution (الجرس): أغلب البيانات الطبيعية</li>
+                            <li>Mean (المتوسط): "الناس طولهم كام في المتوسط"</li>
+                            <li>Standard Deviation: "الناس بتختلف قد إيه"</li>
+                            <li>التطبيق: Weight Initialization, Feature Scaling, Normalization</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+import matplotlib.pyplot as plt
+
+أطوال = np.random.normal(170, 10, 10000)
+plt.hist(أطوال, bins=50, color='#6C5CE7', alpha=0.8)
+plt.title("توزيع أطوال الطلاب 🔔")
+plt.xlabel("الطول (سم)")
+plt.ylabel("عدد الطلاب")
+plt.show()</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>ولّد 3 توزيعات مختلفة (أطوال، درجات، رواتب) وارسمها. هل كلها شكل الجرس؟</p>
+                    </div>
+                </article>
+
+                <!-- EP16 -->
+                <article class="episode-card" data-section="B" data-ep="16">
+                    <div class="ep-header">
+                        <div class="ep-number">16</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag math-tag">Math</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Loss Function — إزاي نقيس غباء الموديل</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>مسابقة رمي سهام 🎯. السهم في المنتصف → <strong>خطأ = 0</strong>. السهم بعيد → <strong>خطأ كبير</strong>. Loss Function = <strong>المسافة بين السهم والهدف</strong>. كل ما أصغر = الموديل أذكى!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li><strong>MSE</strong> (لأرقام): <code>(الحقيقي - التوقع)²</code></li>
+                            <li><strong>Cross-Entropy</strong> (لتصنيف): <code>-log(الاحتمال الصح)</code></li>
+                            <li>الربط الكامل: Forward → Loss → Gradient → Update → كرر</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+# MSE — للأرقام
+حقيقي = 500000
+توقع = 450000
+mse = (حقيقي - توقع) ** 2
+print(f"MSE: {mse:,}")  # 2,500,000,000
+
+# Cross-Entropy — للتصنيف
+print(f"لو قال 90% صح: خطأ = {-np.log(0.9):.3f}")  # 0.105
+print(f"لو قال 10% صح: خطأ = {-np.log(0.1):.3f}")  # 2.302
+# كل ما الاحتمال أقل، الخطأ أكبر بكتير!</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>احسب الـ Loss لموديل بيتوقع أسعار 5 شقق. ارسم الـ Loss لكل شقة وشوف فين أكبر خطأ</p>
+                    </div>
+                </article>
+
+                <!-- ============ SECTION C: ML ============ -->
+                <div class="section-divider" data-section="C">
+                    <div class="divider-content">
+                        <span class="divider-icon">🤖</span>
+                        <h3>القسم C: أول Machine Learning</h3>
+                        <p>10 حلقات · شهر · ابني أول موديل وافهم كل سطر فيه</p>
+                    </div>
+                </div>
+
+                <!-- EP17 -->
+                <article class="episode-card" data-section="C" data-ep="17">
+                    <div class="ep-header">
+                        <div class="ep-number">17</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag ml-tag">ML</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Machine Learning — الكمبيوتر بيتعلم من الأمثلة</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>إزاي الطفل بيتعلم يفرق بين القطة والكلب؟ مش بتقوله القواعد. <strong>بتوريه 100 صورة قطة و100 صورة كلب</strong> وهو لوحده بيتعلم الفرق. <strong>ML = نفس الفكرة بالظبط!</strong></p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>البرمجة التقليدية: قواعد + بيانات → نتيجة</li>
+                            <li>ML: بيانات + نتيجة → الموديل يستنتج القواعد</li>
+                            <li>Supervised vs Unsupervised vs Reinforcement</li>
+                            <li><strong>Train/Test Split</strong>: المذاكرة vs الامتحان — لازم يكون جديد!</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>from sklearn.model_selection import train_test_split
+
+# تقسيم البيانات
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+# 80% للتدريب (المذاكرة)
+# 20% للاختبار (الامتحان) — لازم يكون جديد!</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>حمّل أي dataset من Kaggle وقسمه train/test واعرض إحصائيات كل قسم</p>
+                    </div>
+                </article>
+
+                <!-- EP18-26 (Compact versions) -->
+                <article class="episode-card" data-section="C" data-ep="18">
+                    <div class="ep-header">
+                        <div class="ep-number">18</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag ml-tag">ML</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~25 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Pandas — القوة الخارقة للتعامل مع البيانات</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>Pandas = <strong>Excel بس جوا Python</strong>. بتقدر تفتح ملفات، تفلتر، تجمع، ترتب — كل ده بسطر كود واحد. ده أول سلاح في يد أي Data Scientist.</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>تحميل بيانات: <code>pd.read_csv()</code></li>
+                            <li>أهم 10 عمليات يومية: <code>head, shape, describe, info, isnull, mean, filter, sort, groupby, drop</code></li>
+                            <li>Data Visualization بـ <code>hist()</code> و <code>scatter()</code></li>
+                            <li>EDA (Exploratory Data Analysis) كامل</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import pandas as pd
+
+df = pd.read_csv("houses.csv")
+df.head()                        # أول 5 صفوف
+df.shape                         # (عدد الصفوف, الأعمدة)
+df.describe()                    # إحصائيات
+df.isnull().sum()                # البيانات الناقصة
+df["price"].mean()               # متوسط السعر
+df[df["rooms"] >= 3]             # فلترة
+df.groupby("city")["price"].mean()  # متوسط حسب المدينة</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 التمرين:</h4>
+                        <p>حمّل dataset حقيقي واعمل EDA كامل: إحصائيات + رسومات + اكتشاف بيانات ناقصة</p>
+                    </div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="19">
+                    <div class="ep-header">
+                        <div class="ep-number">19</div>
+                        <div class="ep-info">
+                            <span class="ep-section-tag ml-tag">ML</span>
+                            <span class="ep-type-tag video-tag">🎥 فيديو</span>
+                            <span class="ep-duration">~35 دقيقة</span>
+                        </div>
+                    </div>
+                    <h3 class="ep-title">Linear Regression — أول موديل AI بتبنيه بإيدك</h3>
+                    <div class="ep-analogy">
+                        <span class="analogy-label">💡 التشبيه:</span>
+                        <p>عندك <strong>نقط على ورقة</strong> (مساحة الشقق وأسعارها). عايز ترسم <strong>خط</strong> يعدي من وسطهم بأحسن شكل. لو رسمته صح → تقدر تتوقع سعر أي شقة جديدة!</p>
+                    </div>
+                    <div class="ep-content">
+                        <h4>📐 المحتوى التقني:</h4>
+                        <ul>
+                            <li>الموديل: <code>y = wx + b</code> (سعر = وزن × مساحة + ثابت)</li>
+                            <li><strong>يدوياً</strong>: Forward → Loss → Gradient → Update → كرر</li>
+                            <li><strong>بـ sklearn</strong>: سطرين بس! (ونفسر إيه اللي بيحصل جوا)</li>
+                            <li>Visualization: رسم الخط وهو بيتحسن مع كل epoch</li>
+                        </ul>
+                    </div>
+                    <div class="ep-code">
+                        <h4>💻 Code Demo:</h4>
+                        <pre><code>import numpy as np
+
+مساحة = np.array([50, 70, 90, 110, 130])
+سعر = np.array([200, 280, 360, 420, 510])
+
+w, b, lr = 0.0, 0.0, 0.0001
+for epoch in range(1000):
+    توقع = w * مساحة + b
+    خطأ = np.mean((توقع - سعر) ** 2)
+    dw = np.mean(2 * (توقع - سعر) * مساحة)
+    db = np.mean(2 * (توقع - سعر))
+    w -= lr * dw
+    b -= lr * db
+
+print(f"سعر = {w:.1f} × مساحة + {b:.1f}")
+# توقع شقة 100 متر:
+print(f"شقة 100m²: {w*100+b:.0f} ألف")</code></pre>
+                    </div>
+                    <div class="ep-exercise">
+                        <h4>📝 مشروع:</h4>
+                        <p>ابني "متنبئ أسعار الشقق" كامل — من تنظيف البيانات للتوقع</p>
+                    </div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="20">
+                    <div class="ep-header">
+                        <div class="ep-number">20</div>
+                        <div class="ep-info"><span class="ep-section-tag ml-tag">ML</span><span class="ep-type-tag video-tag">🎥 فيديو</span><span class="ep-duration">~30 دقيقة</span></div>
+                    </div>
+                    <h3 class="ep-title">Classification — الموديل بياخد قرارات (Spam ولا لأ)</h3>
+                    <div class="ep-analogy"><span class="analogy-label">💡 التشبيه:</span><p>Regression = "كام؟" | Classification = "إيه ده؟". Sigmoid Function بتحول أي رقم لاحتمال بين 0 و 1. Confusion Matrix بتقولك "الموديل غلط فين بالظبط".</p></div>
+                    <div class="ep-content"><h4>📐 محتوى:</h4> Logistic Regression · Sigmoid Function · Binary Classification · Confusion Matrix · بناء Spam Classifier</div>
+                    <div class="ep-exercise"><h4>📝 تمرين:</h4><p>ابني Spam Classifier بـ Logistic Regression على dataset حقيقي واحسب Accuracy و Confusion Matrix</p></div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="21">
+                    <div class="ep-header">
+                        <div class="ep-number">21</div>
+                        <div class="ep-info"><span class="ep-section-tag ml-tag">ML</span><span class="ep-type-tag video-tag">🎥 فيديو</span><span class="ep-duration">~30 دقيقة</span></div>
+                    </div>
+                    <h3 class="ep-title">Decision Tree — الموديل اللي بيفكر زيك</h3>
+                    <div class="ep-analogy"><span class="analogy-label">💡 التشبيه:</span><p>زي لعبة <strong>"20 سؤال"</strong>. بتسأل yes/no لغاية ما توصل: "حيوان؟ أيوه → بيطير؟ لا → أليف؟ أيوه → بينونو؟ أيوه → قطة!" Decision Tree = نفس الفكرة!</p></div>
+                    <div class="ep-content"><h4>📐 محتوى:</h4> بناء شجرة يدوياً · Information Gain / Gini · Overfitting والـ Pruning · <strong>Random Forest</strong>: 100 شجرة بتصوت! · XGBoost: أقوى موديل ML كلاسيكي</div>
+                    <div class="ep-exercise"><h4>📝 تمرين:</h4><p>ابني Decision Tree + Random Forest على نفس البيانات وقارن النتايج</p></div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="22">
+                    <div class="ep-header">
+                        <div class="ep-number">22</div>
+                        <div class="ep-info"><span class="ep-section-tag ml-tag">ML</span><span class="ep-type-tag video-tag">🎥 فيديو</span><span class="ep-duration">~25 دقيقة</span></div>
+                    </div>
+                    <h3 class="ep-title">Overfitting vs Underfitting — الموديل حافظ مش فاهم</h3>
+                    <div class="ep-analogy"><span class="analogy-label">💡 التشبيه:</span><p><strong>Underfitting</strong> = طالب مذاكرش → بيغلط في كل حاجة. <strong>Overfitting</strong> = طالب <strong>حافظ</strong> الامتحانات القديمة حرفياً → بيجيب فل في اللي شافه بس بيقع في أي سؤال جديد!</p></div>
+                    <div class="ep-content"><h4>📐 محتوى:</h4> إزاي تكشف Overfitting (Train vs Test gap) · الحلول الخمسة: بيانات أكتر، موديل أبسط، Regularization، Cross-Validation، Early Stopping · رسم Learning Curves</div>
+                    <div class="ep-exercise"><h4>📝 تمرين:</h4><p>درّب موديل معقد (tree عميقة) وموديل بسيط وقارن Train/Test accuracy. أيهما overfitting؟</p></div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="23">
+                    <div class="ep-header">
+                        <div class="ep-number">23</div>
+                        <div class="ep-info"><span class="ep-section-tag ml-tag">ML</span><span class="ep-type-tag video-tag">🎥 فيديو</span><span class="ep-duration">~25 دقيقة</span></div>
+                    </div>
+                    <h3 class="ep-title">Feature Engineering — فن تجهيز البيانات</h3>
+                    <div class="ep-analogy"><span class="analogy-label">💡 التشبيه:</span><p>الموديل زي <strong>الطباخ</strong> — لو أديته مكونات وحشة، حتى لو أحسن طباخ في العالم، الأكل هيطلع وحش. <strong>البيانات = المكونات. Garbage in = Garbage out.</strong></p></div>
+                    <div class="ep-content"><h4>📐 محتوى:</h4> Missing Values · Encoding (One-Hot, Label) · Feature Scaling (Standard, MinMax) · Feature Creation · "80% من شغل Data Scientist = تنظيف البيانات"</div>
+                    <div class="ep-exercise"><h4>📝 تمرين:</h4><p>نظّف dataset فيه بيانات ناقصة وأنواع مختلفة. قارن أداء الموديل قبل وبعد التنظيف</p></div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="24">
+                    <div class="ep-header">
+                        <div class="ep-number">24</div>
+                        <div class="ep-info"><span class="ep-section-tag ml-tag">ML</span><span class="ep-type-tag video-tag">🎥 فيديو</span><span class="ep-duration">~25 دقيقة</span></div>
+                    </div>
+                    <h3 class="ep-title">Evaluation Metrics — مش كل حاجة Accuracy</h3>
+                    <div class="ep-analogy"><span class="analogy-label">💡 التشبيه:</span><p>لو 99% من الناس مش مرضى وموديل بيقول "مش مريض" لكل الناس → <strong>Accuracy = 99%</strong> بس الموديل <strong>عديم الفايدة!</strong> 😂 لازم نقيس صح.</p></div>
+                    <div class="ep-content"><h4>📐 محتوى:</h4> Precision · Recall · F1 Score · ROC Curve & AUC · متى تهتم بـ Precision أكتر ومتى Recall · Cross-Validation</div>
+                    <div class="ep-exercise"><h4>📝 تمرين:</h4><p>احسب كل الـ metrics لموديلك. ارسم ROC Curve. لو بتكشف أمراض — Precision ولا Recall أهم؟</p></div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="25">
+                    <div class="ep-header">
+                        <div class="ep-number">25</div>
+                        <div class="ep-info"><span class="ep-section-tag ml-tag">ML</span><span class="ep-type-tag video-tag">🎥 فيديو</span><span class="ep-duration">~25 دقيقة</span></div>
+                    </div>
+                    <h3 class="ep-title">Unsupervised Learning — التعلم بدون معلم</h3>
+                    <div class="ep-analogy"><span class="analogy-label">💡 التشبيه:</span><p>عندك <strong>100 حبة فاكهة متخلطة</strong>. محدش قالك إيه هي إيه. بس لوحدك هتقدر تقسمهم بناءً على اللون والحجم. ده <strong>Clustering!</strong></p></div>
+                    <div class="ep-content"><h4>📐 محتوى:</h4> K-Means · إزاي تختار K (Elbow Method) · Visualization للـ Clusters · تطبيق: Customer Segmentation</div>
+                    <div class="ep-exercise"><h4>📝 تمرين:</h4><p>قسّم عملاء متجر لمجموعات بـ K-Means وارسم الـ clusters. إيه صفات كل مجموعة؟</p></div>
+                </article>
+
+                <article class="episode-card" data-section="C" data-ep="26">
+                    <div class="ep-header">
+                        <div class="ep-number">26</div>
+                        <div class="ep-info"><span class="ep-section-tag ml-tag">ML</span><span class="ep-type-tag project-tag">🏆 مشروع شامل</span><span class="ep-duration">~40 دقيقة</span></div>
+                    </div>
+                    <h3 class="ep-title">مشروع شامل — End-to-End ML Project</h3>
+                    <div class="ep-analogy"><span class="analogy-label">💡 الهدف:</span><p>المشروع ده بيجمع <strong>كل اللي اتعلمته</strong> في المستوى المبتدئ. من تحميل البيانات لغاية الموديل النهائي. <strong>ده اللي يحطه الطالب في GitHub!</strong></p></div>
+                    <div class="ep-content">
+                        <h4>📐 مشروع "متنبئ أسعار السيارات المستعملة":</h4>
+                        <ul>
+                            <li>📊 تحميل بيانات حقيقية من Kaggle</li>
+                            <li>🔍 EDA كامل بـ Pandas</li>
+                            <li>🔧 Feature Engineering (missing values, encoding, scaling)</li>
+                            <li>🤖 تجربة 3 موديلات (Linear, Tree, Random Forest)</li>
+                            <li>📊 مقارنة النتايج بكل الـ metrics</li>
+                            <li>🏆 اختيار الأفضل وشرح ليه</li>
+                        </ul>
+                    </div>
+                    <div class="ep-exercise"><h4>📝 المطلوب:</h4><p>الطالب يعمل المشروع كامل لوحده ويرفعه على GitHub كأول مشروع في الـ Portfolio!</p></div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Reels Section -->
+    <section class="section reels" id="reels">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📱 محتوى قصير</span>
+                <h2 class="section-title">أفكار Reels & Shorts</h2>
+                <p class="section-desc">محتوى قصير (30-60 ثانية) يجيب مشاهدات ويجذب جمهور جديد</p>
+            </div>
+            <div class="reels-grid">
+                <div class="reel-card" data-type="wow">
+                    <div class="reel-type">🤯 مبهر</div>
+                    <h4>"كل صورة على موبايلك = ملايين الأرقام!"</h4>
+                    <p>اعرض صورة → حولها لأرقام بسطر كود → الناس هتتصدم</p>
+                    <span class="reel-source">من الحلقة 9</span>
+                </div>
+                <div class="reel-card" data-type="tip">
+                    <div class="reel-type">💡 معلومة</div>
+                    <h4>"king - man + woman = queen" — ده بيحصل فعلاً!</h4>
+                    <p>اعرض Word2Vec وإزاي الكمبيوتر بيفهم العلاقات بين الكلمات</p>
+                    <span class="reel-source">من الحلقة 8</span>
+                </div>
+                <div class="reel-card" data-type="wow">
+                    <div class="reel-type">🤯 مبهر</div>
+                    <h4>"3 سطور كود بتتوقع أسعار الشقق!"</h4>
+                    <p>اعرض sklearn Linear Regression في 3 سطور مع نتيجة</p>
+                    <span class="reel-source">من الحلقة 19</span>
+                </div>
+                <div class="reel-card" data-type="myth">
+                    <div class="reel-type">❌ خرافة</div>
+                    <h4>"AI مش محتاج رياضيات" — أكبر كدبة!</h4>
+                    <p>اعرض إن كل حاجة في AI = Matrix Multiplication</p>
+                    <span class="reel-source">من الحلقة 7 و 10</span>
+                </div>
+                <div class="reel-card" data-type="tip">
+                    <div class="reel-type">💡 معلومة</div>
+                    <h4>"Accuracy 99% مش دايماً حاجة كويسة!"</h4>
+                    <p>المثال الشهير: موديل بيقول "مش مريض" لكل الناس → 99% بس عديم الفايدة</p>
+                    <span class="reel-source">من الحلقة 24</span>
+                </div>
+                <div class="reel-card" data-type="challenge">
+                    <div class="reel-type">🎯 تحدي</div>
+                    <h4>"اعمل Spam Detector في 60 ثانية!"</h4>
+                    <p>Speed coding challenge — Naive Bayes في أسرع وقت</p>
+                    <span class="reel-source">من الحلقة 14 و 20</span>
+                </div>
+                <div class="reel-card" data-type="wow">
+                    <div class="reel-type">🤯 مبهر</div>
+                    <h4>"شوف الموديل وهو بيتعلم LIVE!"</h4>
+                    <p>Animation للـ Loss curve وهي بتنزل مع كل epoch — الموديل بيتحسن قدامك</p>
+                    <span class="reel-source">من الحلقة 12 و 19</span>
+                </div>
+                <div class="reel-card" data-type="analogy">
+                    <div class="reel-type">🌍 تشبيه</div>
+                    <h4>"Gradient Descent = واحد تايه في الضلمة على جبل"</h4>
+                    <p>Animation بسيط للتشبيه — بيجيب engagement عالي</p>
+                    <span class="reel-source">من الحلقة 12</span>
+                </div>
+                <div class="reel-card" data-type="tip">
+                    <div class="reel-type">💡 معلومة</div>
+                    <h4>"Overfitting = الطالب اللي حافظ مش فاهم"</h4>
+                    <p>تشبيه مصري جداً — relatable للكل</p>
+                    <span class="reel-source">من الحلقة 22</span>
+                </div>
+                <div class="reel-card" data-type="myth">
+                    <div class="reel-type">❌ خرافة</div>
+                    <h4>"محتاج PhD عشان تتعلم AI" — غلط!</h4>
+                    <p>اعرض إن المطلوب أبسط مما الناس فاكرة</p>
+                    <span class="reel-source">محتوى عام</span>
+                </div>
+                <div class="reel-card" data-type="challenge">
+                    <div class="reel-type">🎯 تحدي</div>
+                    <h4>"5 حاجات Python مش هتصدق إنها سطر واحد!"</h4>
+                    <p>Python one-liners مبهرة — بتجيب shares كتير</p>
+                    <span class="reel-source">من الحلقة 1-6</span>
+                </div>
+                <div class="reel-card" data-type="analogy">
+                    <div class="reel-type">🌍 تشبيه</div>
+                    <h4>"Decision Tree = لعبة 20 سؤال"</h4>
+                    <p>العب اللعبة فعلاً مع الكاميرا وبعدين اعرض الكود</p>
+                    <span class="reel-source">من الحلقة 21</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🏆 المشاريع</span>
+                <h2 class="section-title">مشاريع نهاية المستوى</h2>
+                <p class="section-desc">3 مشاريع عملية — كل مشروع يحطه الطالب في GitHub</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">🏠</div>
+                    <span class="project-number">المشروع 1</span>
+                    <h3>متنبئ أسعار الشقق</h3>
+                    <div class="project-tech">
+                        <span>Linear Regression</span>
+                        <span>Pandas</span>
+                        <span>Feature Engineering</span>
+                        <span>Matplotlib</span>
+                    </div>
+                    <p>الطالب يبني موديل يتوقع أسعار الشقق بناءً على المساحة والموقع وعدد الغرف. يتدرب على Gradient Descent يدوياً ثم بـ sklearn.</p>
+                    <div class="project-output">
+                        <h5>المخرجات:</h5>
+                        <ul>
+                            <li>Jupyter Notebook كامل</li>
+                            <li>EDA + Visualizations</li>
+                            <li>Model from scratch + sklearn</li>
+                            <li>README.md على GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">📧</div>
+                    <span class="project-number">المشروع 2</span>
+                    <h3>مصنف رسائل Spam</h3>
+                    <div class="project-tech">
+                        <span>Logistic Regression</span>
+                        <span>Naive Bayes</span>
+                        <span>Text Processing</span>
+                        <span>Evaluation</span>
+                    </div>
+                    <p>الطالب يبني Spam Filter يقدر يفرق بين الرسائل الحقيقية والـ Spam. يستخدم Bayes و Logistic Regression ويقارن بينهم.</p>
+                    <div class="project-output">
+                        <h5>المخرجات:</h5>
+                        <ul>
+                            <li>Bayes Classifier from scratch</li>
+                            <li>Logistic Regression مقارنة</li>
+                            <li>Confusion Matrix + Metrics</li>
+                            <li>Interactive demo</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-card featured">
+                    <div class="project-icon">🚗</div>
+                    <span class="project-number">المشروع الشامل</span>
+                    <h3>متنبئ أسعار السيارات</h3>
+                    <div class="project-tech">
+                        <span>Random Forest</span>
+                        <span>XGBoost</span>
+                        <span>Full Pipeline</span>
+                        <span>All Metrics</span>
+                    </div>
+                    <p>مشروع End-to-End يجمع كل اللي اتعلمه الطالب. من تحميل البيانات لاختيار أفضل موديل. ده المشروع اللي يتحط في الـ Portfolio!</p>
+                    <div class="project-output">
+                        <h5>المخرجات:</h5>
+                        <ul>
+                            <li>Full ML Pipeline</li>
+                            <li>3 Models compared</li>
+                            <li>Complete EDA + Feature Eng.</li>
+                            <li>GitHub repo + README</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="section timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📅 الجدول</span>
+                <h2 class="section-title">جدول النشر — 3 أشهر</h2>
+                <p class="section-desc">حلقتين أسبوعياً + Reel واحد = 3 أشهر للمستوى المبتدئ</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-month">
+                    <h3 class="month-title">الشهر الأول</h3>
+                    <p class="month-subtitle">Python + بداية الرياضيات</p>
+                    <div class="timeline-weeks">
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 1</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP01: أول سطر كود</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP02: if/else</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "أول كود كتبته"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 2</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP03: الحلقات</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP04: Lists & Dicts</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "5 one-liners"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 3</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP05: Functions</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP06: NumPy</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "Spam detector بسيط"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 4</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP07: مقدمة الرياضيات</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP08: Vectors</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "الصورة = أرقام!"</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-month">
+                    <h3 class="month-title">الشهر الثاني</h3>
+                    <p class="month-subtitle">باقي الرياضيات + الاحتمالات</p>
+                    <div class="timeline-weeks">
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 5</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP09: Matrices</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP10: ضرب Matrices</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "Matrix Multiplication بصرياً"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 6</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP11: المشتقات</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP12: Gradient Descent</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "الجبل والضلمة"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 7</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP13: الاحتمالات</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP14: Bayes</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "Bayes في 60 ثانية"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 8</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP15: التوزيعات</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP16: Loss Function</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "Normal Distribution في كل مكان"</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-month">
+                    <h3 class="month-title">الشهر الثالث</h3>
+                    <p class="month-subtitle">Machine Learning + المشاريع</p>
+                    <div class="timeline-weeks">
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 9</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP17: ML Overview</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP18: Pandas</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "ML في 60 ثانية"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 10</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP19: Linear Regression</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP20: Classification</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "3 سطور تتوقع أسعار!"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 11</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP21: Decision Trees</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP22: Overfitting</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "الموديل حافظ مش فاهم"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 12</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP23: Feature Engineering</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP24: Metrics</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "99% Accuracy الوهمية"</div>
+                            </div>
+                        </div>
+                        <div class="week-card">
+                            <span class="week-label">الأسبوع 13</span>
+                            <div class="week-content">
+                                <div class="day-item"><span class="day">أحد</span> EP25: Clustering</div>
+                                <div class="day-item"><span class="day">أربعاء</span> EP26: المشروع الشامل</div>
+                                <div class="day-item reel"><span class="day">جمعة</span> 📱 Reel: "3 أشهر AI — النتيجة"</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exam Section -->
+    <section class="section exam" id="exam">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">✅ اختبار الانتقال</span>
+                <h2 class="section-title">امتحان الانتقال للمستوى المتوسط</h2>
+                <p class="section-desc">لو الطالب يقدر يجاوب على الأسئلة دي → جاهز للمستوى المتوسط</p>
+            </div>
+            <div class="exam-grid">
+                <div class="exam-q">
+                    <span class="q-number">1</span>
+                    <p>إيه الفرق بين Supervised و Unsupervised Learning؟ ادي مثال لكل واحد.</p>
+                </div>
+                <div class="exam-q">
+                    <span class="q-number">2</span>
+                    <p>إيه معنى Overfitting؟ اشرحه بتشبيه واذكر 3 طرق لحله.</p>
+                </div>
+                <div class="exam-q">
+                    <span class="q-number">3</span>
+                    <p>اشرح Gradient Descent كأنك بتكلم واحد مش فاهم أي حاجة في الرياضيات.</p>
+                </div>
+                <div class="exam-q">
+                    <span class="q-number">4</span>
+                    <p>ليه بنعمل Train/Test Split؟ إيه اللي بيحصل لو مقسمناش؟</p>
+                </div>
+                <div class="exam-q">
+                    <span class="q-number">5</span>
+                    <p>إيه الفرق بين Precision و Recall؟ لو بتكشف أمراض — أيهما أهم وليه؟</p>
+                </div>
+                <div class="exam-q">
+                    <span class="q-number">6</span>
+                    <p>🛠️ <strong>عملي:</strong> ابني موديل ML كامل (من البيانات للنتيجة) على dataset جديد لوحدك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🧠</span>
+                    <h3>AI Content Plan</h3>
+                    <p>خطة محتوى شاملة لتعليم الذكاء الاصطناعي</p>
+                </div>
+                <div class="footer-levels">
+                    <h4>المستويات</h4>
+                    <div class="level-status">
+                        <span class="level-item active-level">🟢 المبتدئ — أنت هنا</span>
+                        <a href="intermediate.html" class="level-item clickable-level">🟡 المتوسط — متاح الآن</a>
+                        <a href="advanced.html" class="level-item clickable-level">🔴 الاحترافي — متاح الآن</a>
+                    </div>
+                </div>
+                <div class="footer-stats-box">
+                    <h4>ملخص المستوى</h4>
+                    <p>26 حلقة · 12+ Reel · 3 مشاريع · 3 أشهر</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>تم إعداد هذه الخطة لمراجعتها واعتمادها — يونيو 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
